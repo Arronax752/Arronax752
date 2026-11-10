@@ -55,6 +55,6 @@ My current interests are **programming, web development, Linux, networking, and 
 </div>
 
 ## Projects
-* <a href="./Flask">Flask Backend Project </a>
-* <a href="./Websites">Static & Birthday Websites</a>
-* <a href="./Optimus">Optimus — Voice Assistant</a>
+* <a href="https://github.com/Arronax752/python_flask_webserver">Flask Backend Project </a>
+* <a href="">Static & Birthday Websites</a>
+* <a href="https://github.com/Arronax752/optimus">Optimus — Voice Assistant</a>
