@@ -1,3 +1,6 @@
+<img width="100%" height="415" alt="images" src="https://github.com/user-attachments/assets/20228ed8-210f-46ff-84c4-8d669fca0987" />
+
+
 # Hello, I'm Atul 👋
 
 A student interested in programming, technology, Linux, and cybersecurity.
