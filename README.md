@@ -2,22 +2,9 @@
 
 
 # Hello, I'm Atul 👋
+A student interested in programming and technology.
 
-A student interested in programming, technology, Linux, and cybersecurity.
-
-I like learning by actually building things — from small websites and Flask backends to larger projects like my voice assistant.
-
-## Objective
-
-Build, experiment, break things, and understand how software works by creating real projects.
-
-My current interests are **programming, web development, Linux, networking, and cybersecurity**.
-
-## 🎯 Currently Focus & Skill Building
-- 🔬 **Active Domain:** Web Application Penetration Testing (PortSwigger Web Security Academy)
-- 🟢 **Completed:** Server-Side Vulnerabilities (Path Traversal, Authentication, SSRF, Access Control)
-- 🟡 **In Progress:** SQL Injection (Retrieving hidden data, UNION attacks, Blind SQLi exploitation)
-- 🛠️ **Next Up:** Detailed Authentication Vulnerabilities
+### Welcome to my repository 
 
 | Skill                       | Associated Project                       |
 | --------------------------- | ---------------------------------------- |
