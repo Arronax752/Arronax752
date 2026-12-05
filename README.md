@@ -1,7 +1,5 @@
-
-# Intro
-A student interested in programming and technology.
-
+![](banner.gif)
+Interested in programming and technology.
 ### Welcome to my repository 
 
 | Skill                       | Associated Project                       |
