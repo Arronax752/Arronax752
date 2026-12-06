@@ -1,4 +1,5 @@
-![](banner.gif)
+<img width="100%" height="270" alt="banner" src="https://github.com/user-attachments/assets/ec00e8f7-7d84-43fb-acdc-ded834317c4b" />
+
 
 Interested in programming and technology.
 ### Welcome to my repository 
