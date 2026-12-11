@@ -46,3 +46,7 @@ Interested in programming and technology.
 * <a href="https://github.com/Arronax752/python_flask_webserver">Flask Backend Project </a>
 * <a href="">Static & Birthday Websites</a>
 * <a href="https://github.com/Arronax752/optimus">Optimus — Voice Assistant</a>
+
+## Socials
+* <a href="https://tryhackme.com/p/Arronax752?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=f4b6ce81d5e2&utm_source=copy&share_date=2026-11-28&share" > THM Profile </a>
+*  <a href="https://www.credly.com/users/atul-kumar-sinha.26ey2/badges/credly" > Credily profile </a>
